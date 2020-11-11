@@ -16,11 +16,11 @@ MWSegEval is an image analysis toolbox that provides methods to automatically se
 
 [2. Workflow](https://github.com/djkurran/MWSegEval/wiki/2.-Workflow)
 
-[2.1 Input forward and reconstruction models for processing](https://github.com/djkurran/MWSegEval/wiki/2.1 Workflow-input models)
+[2.1 Input forward and reconstruction models for processing](https://github.com/djkurran/MWSegEval/wiki/2.1-Workflow-input-models)
 
-[A. Rectangular mesh elements (Matlab)](https://github.com/djkurran/MWSegEval/wiki/2.1 Workflow-input models)
+[A. Rectangular mesh elements (Matlab)](https://github.com/djkurran/MWSegEval/wiki/2.1-Workflow-input-models)
 
-[B. Triangular mesh elements](https://github.com/djkurran/MWSegEval/wiki/2.1 Workflow-input models)
+[B. Triangular mesh elements](https://github.com/djkurran/MWSegEval/wiki/2.1-Workflow-input-models)
 
 [2.2 Segment forward and reconstructed models into tissue masks](https://github.com/djkurran/MWSegEval/wiki/2.2 Workflow-Segment models)
 
