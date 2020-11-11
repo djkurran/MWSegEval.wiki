@@ -22,11 +22,11 @@ MWSegEval is an image analysis toolbox that provides methods to automatically se
 
 [B. Triangular mesh elements](https://github.com/djkurran/MWSegEval/wiki/2.1-Workflow-input-models)
 
-[2.2 Segment forward and reconstructed models into tissue masks](https://github.com/djkurran/MWSegEval/wiki/2.2 Workflow-Segment models)
+[2.2 Segment forward and reconstructed models into tissue masks](https://github.com/djkurran/MWSegEval/wiki/2.2-Workflow-Segment-models)
 
-[A. Thresholding technique](https://github.com/djkurran/MWSegEval/wiki/2.2 Workflow-Segment models)
+[A. Thresholding technique](https://github.com/djkurran/MWSegEval/wiki/2.2-Workflow-Segment-models)
 
-[B. Automatic technique](https://github.com/djkurran/MWSegEval/wiki/2.2 Workflow-Segment models)
+[B. Automatic technique](https://github.com/djkurran/MWSegEval/wiki/2.2-Workflow-Segment-models)
 
 [2.3 Analyze tissue interfaces](https://github.com/djkurran/MWSegEval/wiki/2.3-2.6 Workflow-Analyze models)
 
