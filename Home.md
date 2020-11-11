@@ -36,7 +36,7 @@ MWSegEval is an image analysis toolbox that provides methods to automatically se
 
 [2.6 Output csv file of metric values of each tissue type](https://github.com/djkurran/MWSegEval/wiki/2.3-2.6-Workflow-Analyze-models)
 
-[3. Video demonstrations](https://github.com/djkurran/MWSegEval/wiki/3. Video demonstrations)
+[3. Video demonstrations](https://github.com/djkurran/MWSegEval/wiki/3.-Video-demonstrations)
 
 [References](https://github.com/djkurran/MWSegEval/wiki/References)
 
