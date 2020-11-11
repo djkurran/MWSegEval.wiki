@@ -14,7 +14,7 @@ MWSegEval is an image analysis toolbox that provides methods to automatically se
 
 [1.2 Accessing MWSegEval toolbox through a Graphical User Interface (GUI)](https://github.com/djkurran/MWSegEval/wiki/1.-Software-requirements)
 
-[2. Workflow](https://github.com/djkurran/MWSegEval/wiki/2. Workflow)
+[2. Workflow](https://github.com/djkurran/MWSegEval/wiki/2.-Workflow)
 
 [2.1 Input forward and reconstruction models for processing](https://github.com/djkurran/MWSegEval/wiki/2.1 Workflow-input models)
 
