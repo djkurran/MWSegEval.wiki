@@ -42,4 +42,4 @@ MWSegEval is an image analysis toolbox that provides methods to automatically se
 
 [A.1. Appendix List of metrics applied to each tissue type](https://github.com/djkurran/MWSegEval/wiki/A.1.-Appendix-List-of-metrics)
 
-[A.2. Appendix Detailed description of metrics](https://github.com/djkurran/MWSegEval/wiki/A.2. Appendix Description of metrics)
+[A.2. Appendix Detailed description of metrics](https://github.com/djkurran/MWSegEval/wiki/A.2.-Appendix-Description-of-metrics)
