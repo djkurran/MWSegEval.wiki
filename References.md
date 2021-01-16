@@ -18,5 +18,15 @@
 14.	F.J.  Massey, “The Kolmogorov-Smirnov Test for Goodness of Fit.” Journal of the American Statistical Association, vol. 46, no. 253,  pp. 68–78, 1951.
 15.	L.H. Miller, “Table of Percentage Points of Kolmogorov Statistics.” Journal of the American Statistical Association. vol. 51, no. 273, pp. 111–121, 1956.
 16.	D.Kurrant, J. Bourqui, and E. Fear, “Surface estimation for microwave imaging”, Sensors, Vol. 17, no. 7, p. 1658, 2017.
-17.	R.Garnavi, M.Aldeen, S. Finch, and G. Varigos, “Global versus hybrid thresholding for border detection in dermoscopy images”, Proc. ICISP Image and signal processing, pp. 531-540, 2010.
-
+17.	R.Garnavi, M.Aldeen, S. Finch, and G. Varigos, “Global versus hybrid thresholding for border detection in dermoscopy images”, Proc. ICISP image and signal processing, pp. 531-540, 2010.
+18.	M. Pastorino. Microwave Imaging; John Wiley & Sons: Hoboken, NJ, USA, 2010.
+19.	M. Omer, E.C. Fear. Automated 3D method for the construction of flexible and reconfigurable numerical breast models from MRI scans. Med. Biol. Eng. Comput. 2018, 56, 1027–1040.
+20.	E. Zastrow, S.K. Davis, M. Lazebnik, F. Kelcz, B.Van Veen, S.C. Hagness. Development of anatomically realistic nu-merical breast phantoms with accurate dielectric properties for modeling microwave interactions with the human breast. IEEE Trans. Biom. Eng. 2008, 55, 2792–2800.
+21.	A. Zakaria, C. Gilmore, J. LoVetri. Finite–element contrast source inversion method for microwave imaging. Inverse Probl. 2010, 26, 115010.
+22.	T. Rubaek, P.M. Meaney, P. Meincke, K.D. Paulsen. Nonlinear microwave imaging for breast cancer screening using Gauss–Newton’s method and the CGLS inversion algorithm. IEEE Trans. Antennas Propag. 2007, 55, 2320–2331.
+23.	A. Fhager, P. Hashemzadeh, M. Persson. Reconstruction quality and spectral content of an electromagnetic time–domain inversion algorithm. IEEE Trans. Biomed. Eng. 2006, 53, 1594–1604.
+24.	R. Scapaticci, I. Catapano, L. Crocco. Wavelet–based adaptive multiresolution inversion for quantitative microwave imaging of breast tissues. IEEE Trans. Antennas Propag. 2012, 60, 3717–3726.
+25.	R. Palmeri, M. Bevacqua, R. Scapaticci, A. Morabito, L. Crocco, T. Isernia. Biomedical imaging via wavelet–based regu-larization and distorted iterated virtual experiments. In Proceedings of the 2017 International Conference on Electromag-netics in Advanced Applications (ICEAA), Verona, Italy, 11–15 September 2017; pp. 1381–1384.
+26.	J.D. Shea, P. Kosmas, S.C. Hagness, B.D. van Veen. Three–dimensional microwave imaging of realistic numerical breast phantoms via a multiple–frequency inverse scattering technique. Med. Phys. 2010, 37, 4210–4226.
+27.	Z. Miao, P. Kosmas. Multiple–frequency DBIM–TwIST algorithm for microwave breast imaging. IEEE Trans. Antennas Propag. 2017, 65, 2507–2516.
+28.	M. Maffongelli, S. Poretti, A. Salvadè, R.D. Monleone, F. Meani, A. Fedeli, M. Pastorino, A. Randazzo. Preliminary test of a prototype of microwave axial tomograph for medical applications. In Proceedings of the 2015 IEEE International Sympo-sium on Medical Measurements and Applications (MeMeA), Torino, Italy, 7–9 May 2015; pp. 46–51.
