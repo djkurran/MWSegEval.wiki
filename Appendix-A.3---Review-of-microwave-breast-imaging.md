@@ -10,12 +10,15 @@ Figure A.3.1. Microwave breast imaging is implemented by encircling the breast w
 
 Figure A.3.2. Microwave breast imaging procedure. A breast (represented by a forward model for a numerical study or measurements of a patient) is successively illuminated by incident fields from different directions. Microwave tomography is a model–based modality that extracts internal tissue information from the resulting scattered and transmitted fields to iteratively reconstruct an approximation of the actual spatial distribution of dielectric properties of tissues in the breast interior. Different tissue types are distinguished from each other by their characteristic dielectric properties.
 
-# 1. Analysis of geometric properties of reconstructed tissue masks
+# 1. Acquisition of microwave data (numerical or patient)
 
 ***
 
 Medical imaging with microwave tomography is a noninvasive approach for breast health monitoring to complement X–ray mammography. For a typical imaging scenario, a multi–illumination method is implemented by encircling the breast with antennas that act as both transmitters and receivers as shown in figure A3.1.  The breast is sequentially illuminated with incident electromagnetic fields from a transmitter. The field distribution changes in response to dielectric property variations as the microwaves propagate through the breast so the resulting scattered and transmitted fields encode the spatial distribution of these dielectric properties. Receivers located along the periphery of the breast detect the scattered and transmitted fields after the microwaves have been transmitted through the breast. Information related to the breast’s profile is then extracted from the field measurements.
 
+# 2. Approximating spatial distribution of dielectric properties over inverse model elements
+
+***
 Microwave tomography is a model–based imaging modality that extracts internal tissue information from the field measurements to reconstruct an approximation of the actual spatial distribution of the dielectric properties over a reconstruction model consisting of discrete elements. With microwave tomography, bulk tissue characterization is the goal rather than more detailed depiction at the cellular level.
 
 The dielectric properties of the breast tissues are represented by a complex permittivity where the real and imaginary components infer the ability of the tissue to store and absorb microwave energy, respectively [18]. The breast tissue types corresponding to skin, adipose (or fatty), transition, fibroglandular, and malignant tissues are characterized by their dielectric properties, which is supported by a number of large–scale studies [5–6]. Therefore, the complex permittivity profile that is reconstructed to form an image may be used to distinguish different tissue types. Estimating values of the dielectric properties of tissues over the model in order to reconstruct an image of the interior of the breast is achieved by solving an inverse scattering problem. The inverse problem is non–linear, so the model values are estimated iteratively using a process summarized in Figure A3.2.
