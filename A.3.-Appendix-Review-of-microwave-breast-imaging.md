@@ -4,7 +4,7 @@
 
 ![](https://github.com/djkurran/MWSegEval/blob/main/figures/figureA.3.1.png)
 
-Figure A.3.1. Microwave breast imaging is implemented by encircling the breast with antennas that can function as either a transmitter or a receiver. It is a multi–illumination approach, so the breast is successively illuminated from transmitter Tx with known incident electromagnetic fields (u<sup>ince</sup>). The resulting scattered (u<sup>scate</sup>) and transmitted fields are received by receivers Rx positioned at **q** on the breast’s periphery *S* and recorded by a measurement system. The process is repeated by successively illuminating the breast from different directions with different transmitters. The aim of microwave tomography is to reconstruct the dielectric profile \[ \epsilon\](**r**) of the breast at points **r** within imaging domain *D* from the measurements.
+Figure A.3.1. Microwave breast imaging is implemented by encircling the breast with antennas that can function as either a transmitter or a receiver. It is a multi–illumination approach, so the breast is successively illuminated from transmitter Tx with known incident electromagnetic fields (u<sup>inc</sup>). The resulting scattered (u<sup>scat</sup>) and transmitted fields are received by receivers Rx positioned at **q** on the breast’s periphery *S* and recorded by a measurement system. The process is repeated by successively illuminating the breast from different directions with different transmitters. The aim of microwave tomography is to reconstruct the dielectric profile ϵ(**r**) of the breast at points **r** within imaging domain *D* from the measurements.
 
 ![](https://github.com/djkurran/MWSegEval/blob/main/figures/figureA.3.2.png)
 
