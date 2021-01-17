@@ -30,7 +30,7 @@ MWSegEval is an image analysis toolbox that provides methods to automatically se
 
 [C. Tissue artefact filtering](https://github.com/djkurran/MWSegEval/wiki/2.2-Workflow-Segment-models)
 
-[2.3 Analyze tissue interfaces](https://github.com/djkurran/MWSegEval/wiki/2.3–2.6-Workflow-Analyze-models)
+[2.3 Analyze tissue interfaces](https://github.com/djkurran/MWSegEval/wiki/2.3-2.6-Workflow-Analyze-models)
 
 [2.4 Analyze geometric properties](https://github.com/djkurran/MWSegEval/wiki/2.3–2.6-Workflow-Analyze-models)
 
